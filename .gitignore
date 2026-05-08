@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+ENV/
+
+# IDE / local tools
+.vscode/
+.idea/
+.bevel/
+
+# Streamlit / secrets (never commit)
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Participant experiments (optional — remove these lines if you want to track solutions)
+participant_phase1.py
+participant_phase2.py
